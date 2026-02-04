@@ -1,0 +1,19 @@
+{
+    "name": "akhil-dev-portfolio",
+    "version": "1.0.0",
+    "description": "Portfolio website for G. Nishi Akhil Dev - Developer & Ethical Hacker",
+    "main": "index.html",
+    "scripts": {
+        "dev": "python -m http.server 8000",
+        "preview": "start index.html"
+    },
+    "keywords": [
+        "portfolio",
+        "developer",
+        "ethical-hacker",
+        "python",
+        "c-programming"
+    ],
+    "author": "G. Nishi Akhil Dev",
+    "license": "MIT"
+}
